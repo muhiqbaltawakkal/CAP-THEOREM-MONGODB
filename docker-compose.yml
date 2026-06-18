@@ -1,0 +1,16 @@
+services:
+  mongo-node1:
+    image: mongo:latest
+    container_name: mongo-node1
+    hostname: mongo-node1
+    command: mongod --replSet rs0
+    ports:
+      - "27017:27017"
+
+  mongo-node2:
+    image: mongo:latest
+    container_name: mongo-node2
+    hostname: mongo-node2
+    command: mongod --replSet rs0
+    ports:
+      - "27018:27017"
